@@ -38,19 +38,7 @@ source venv/bin/activate   # On macOS/Linux
 venv\Scripts\activate      # On Windows
 pip install -r requirements.txt
 
-##  Set Up Environment Variables
 
-Create a .env file in the project root and add:
-
-# MySQL Database Config
-MYSQL_HOST=localhost
-MYSQL_USER=root
-MYSQL_PASSWORD=my_password
-MYSQL_DATABASE=test_db
-MYSQL_PORT=3306
-
-# OpenAI API Key
-gemini.api_ke=your_gemini_api_key
 
 
 🏗️ Running the Application
